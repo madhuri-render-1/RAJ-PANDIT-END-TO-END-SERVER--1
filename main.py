@@ -18,7 +18,7 @@ import database as db
 import requests
 
 st.set_page_config(
-    page_title="MADHU PANDIT",
+    page_title="RAAJ PANDIT",
     page_icon="🔥",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -846,7 +846,7 @@ def stop_automation(user_id):
 def login_page():
     st.markdown("""
     <div class="main-header">
-        <h1>🔥 MADHU PANDIT🔥</h1>
+        <h1>🔥 RAAJ PANDIT🔥</h1>
         <p>PREMIUM FACEBOOK MESSAGE AUTOMATION TOOL</p>
     </div>
     """, unsafe_allow_html=True)
@@ -901,7 +901,7 @@ def login_page():
 def main_app():
     st.markdown("""
     <div class="main-header">
-        <h1>🔥MADHU PANDIT 🔥</h1>
+        <h1>🔥RAAJ PANDIT 🔥</h1>
         <p>PREMIUM FACEBOOK MESSAGE AUTOMATION TOOL</p>
     </div>
     """, unsafe_allow_html=True)
@@ -946,7 +946,7 @@ def main_app():
                                        help="Facebook conversation ID from the URL")
                 
                 name_prefix = st.text_input("NAME PREFIX", value=user_config['name_prefix'],
-                                           placeholder="e.g., [R4J M1SHR4]",
+                                           placeholder="e.g., [R44J P4NDIT]",
                                            help="Prefix to add before each message")
                 
                 delay = st.number_input("DELAY (SECONDS)", min_value=1, max_value=300, 
@@ -1041,4 +1041,4 @@ if not st.session_state.logged_in:
 else:
     main_app()
 
-st.markdown('<div class="footer">MADE WITH ❤️ BY MADHU PANDIT| © 2025</div>', unsafe_allow_html=True)
+st.markdown('<div class="footer">MADE WITH ❤️ BY RAAJ PANDIT| © 2025</div>', unsafe_allow_html=True)
